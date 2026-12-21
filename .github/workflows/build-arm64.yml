@@ -5,10 +5,8 @@ jobs:
   build:
     runs-on: ubuntu-24.04-arm
     steps:
-      - name: Ambil kode v1.5.0
+      - name: Ambil kode
         uses: actions/checkout@v4
-        with:
-          ref: v1.5.0
       - name: Pasang dependensi sistem
         run: |
           sudo apt-get update
